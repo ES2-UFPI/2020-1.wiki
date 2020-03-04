@@ -4,7 +4,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 [TODO]: adicionar descrição dos times e links p/ as wikis dos sub-projetos 
 
-***
 # Times de Desenvolvimento. 
 
 ---
