@@ -2,4 +2,31 @@
 
 Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para o desenvolvimento dos projetos da disciplinas. Documentações específicas de cada projeto deverão ser criadas nas respectivas wiki:
 
-[TODO]: adicionar links p/ as wikis dos sub-projetos 
+[TODO]: adicionar descrição dos times e links p/ as wikis dos sub-projetos 
+
+***
+# Times de Desenvolvimento. 
+---
+## Time_1 (link p/ a wiki)
+#### Nome:_______
+#### Lider: https://github.com/______
+#### Membros:
+* [nome - login](https://github.com/login)
+* [nome - login](https://github.com/login)
+* [nome - login](https://github.com/login)
+* [nome - login](https://github.com/login)
+
+...
+
+***
+# Times de Desenvolvimento. 
+---
+## Time_n (link p/ a wiki)
+#### Nome:_______
+#### Lider: https://github.com/______
+#### Membros:
+* [nome - login](https://github.com/login)
+* [nome - login](https://github.com/login)
+* [nome - login](https://github.com/login)
+* [nome - login](https://github.com/login)
+ 
