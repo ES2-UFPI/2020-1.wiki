@@ -17,10 +17,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
 
-...
 
 ---
-## Time_n (link p/ a wiki)
+
+## Time_2 (link p/ a wiki)
 #### Nome:_______
 #### Lider: https://github.com/______
 #### Membros:
@@ -29,10 +29,9 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
 
-...
-
 ---
-## Time_2 (link p/ a wiki)
+
+## Time_3 (link p/ a wiki)
 #### Nome:_______
 #### Lider: https://github.com/______
 #### Membros:
