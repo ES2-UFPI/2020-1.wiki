@@ -6,6 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ***
 # Times de Desenvolvimento. 
+
 ---
 ## Time_1 (link p/ a wiki)
 #### Nome:_______
@@ -19,7 +20,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 ...
 
 ***
-# Times de Desenvolvimento. 
+
 ---
 ## Time_n (link p/ a wiki)
 #### Nome:_______
