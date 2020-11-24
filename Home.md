@@ -7,13 +7,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 # Times de Desenvolvimento. 
 
 ## [QuizMania](https://github.com/ES2-UFPI/QuizMania/wiki)
-#### Nome:_______
-#### Lider: https://github.com/DanielDantasL
+#### Nome: QuizMania
+#### Lider Atual: [Daniel](https://github.com/DanielDantasL)
 #### Membros:
+* Carlos Daniel de Araújo Campelo - [carlosdac](https://github.com/carlosdac)
 * Daniel Leite Dantas - [DanielDantasL](https://github.com/DanielDantasL)
-* [nome - login](https://github.com/login)
-* [nome - login](https://github.com/login)
-* [nome - login](https://github.com/login)
+* Estevam Amorim de Carvalho Alves - [EstevamAmorim](https://github.com/EstevamAmorim)
 
 
 ## Time_2 (link p/ a wiki)
