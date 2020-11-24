@@ -6,11 +6,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## Time_1 (link p/ a wiki)
+## [QuizMania](https://github.com/ES2-UFPI/QuizMania/wiki)
 #### Nome:_______
-#### Lider: https://github.com/______
+#### Lider: https://github.com/DanielDantasL
 #### Membros:
-* [nome - login](https://github.com/login)
+* Daniel Leite Dantas - [DanielDantasL](https://github.com/DanielDantasL)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
