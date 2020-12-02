@@ -29,7 +29,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: Maltese
 #### Lider: https://github.com/ES2-UFPI/maltese
 #### Membros:
-* João Pedro dos Santos Patrocinio [jpedrodsp](https://github.com/jpedrodsp)
+* João Pedro dos Santos Patrocinio - [jpedrodsp](https://github.com/jpedrodsp)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
