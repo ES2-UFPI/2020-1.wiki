@@ -26,10 +26,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## Time_3 (link p/ a wiki)
-#### Nome:_______
-#### Lider: https://github.com/______
+#### Nome: Maltese
+#### Lider: https://github.com/ES2-UFPI/maltese
 #### Membros:
-* [nome - login](https://github.com/login)
+* João Pedro dos Santos Patrocinio [jpedrodsp](https://github.com/jpedrodsp)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
