@@ -25,11 +25,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Marcus Rocha - [Marcus](https://github.com/Marcus-W-Rocha)
 
 
-## Time_3 (link p/ a wiki)
+## [Maltese](https://github.com/ES2-UFPI/maltese)
 #### Nome: Maltese
-#### Lider: https://github.com/ES2-UFPI/maltese
+#### Lider: ?
 #### Membros:
-* João Pedro dos Santos Patrocinio - [jpedrodsp](https://github.com/jpedrodsp)
+* João Pedro Patrocinio - [jpedrodsp](https://github.com/jpedrodsp)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
