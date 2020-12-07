@@ -30,7 +30,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Lider: [João Pedro Patrocinio](https://github.com/jpedrodsp)
 #### Membros:
 * João Pedro Patrocinio - [jpedrodsp](https://github.com/jpedrodsp)
-* [nome - login](https://github.com/login)
+* Wenderson Pacheco - [wenderson-p](https://github.com/wenderson-p)
 * [nome - login](https://github.com/login)
 * [nome - login](https://github.com/login)
  
