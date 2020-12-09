@@ -31,6 +31,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Membros:
 * João Pedro Patrocinio - [jpedrodsp](https://github.com/jpedrodsp)
 * Wenderson Pacheco - [wenderson-p](https://github.com/wenderson-p)
-* [nome - login](https://github.com/login)
-* [nome - login](https://github.com/login)
+* [Natanael Oliveira](https://github.com/natannear)
+* [Alexander Oliveira](https://github.com/alex-oliv)
  
