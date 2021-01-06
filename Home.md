@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## [QuizMania](https://github.com/ES2-UFPI/QuizMania/wiki)
 #### Nome: QuizMania
-#### Lider Atual: [Estevam ](https://github.com/EstevamAmorim)
+#### Lider Atual: [Daniel](https://github.com/DanielDantasL)
 #### Membros:
 * Carlos Daniel de Araújo Campelo - [carlosdac](https://github.com/carlosdac)
 * Daniel Leite Dantas - [DanielDantasL](https://github.com/DanielDantasL)
