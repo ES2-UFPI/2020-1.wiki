@@ -17,7 +17,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## [TourMaker](https://github.com/ES2-UFPI/TourMaker/wiki)
 #### Nome: TourMaker
-#### Lider Atual: [Marcus](https://github.com/Marcus-W-Rocha)
+#### Lider Atual: [Anderson](https://github.com/metangross)
 #### Membros:
 * Anderson - [metangross](https://github.com/metangross)
 * Gilvaneide Sousa - [gsnf](https://github.com/gsnf)
