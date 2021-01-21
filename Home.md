@@ -17,7 +17,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## [TourMaker](https://github.com/ES2-UFPI/TourMaker/wiki)
 #### Nome: TourMaker
-#### Lider Atual: [Anderson](https://github.com/metangross)
+#### Lider Atual: [mayronjr](https://github.com/mayronjr)
 #### Membros:
 * Anderson - [metangross](https://github.com/metangross)
 * Gilvaneide Sousa - [gsnf](https://github.com/gsnf)
